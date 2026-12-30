@@ -1,2 +1,0 @@
-# sysmeditech
-sysmeditech development
